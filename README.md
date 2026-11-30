@@ -2,10 +2,12 @@
 
 <img src="https://cdn.acedata.cloud/acemusic-icon-52deddfc87b9.png" height="64" width="64" alt="ACE Music" />
 
-在 OneBot V11 的超级用户私聊中提交一次歌曲创作，并用原任务 ID 查询结果。创作会使用所选应用的 Credits。当前版本是独立源码候选。
+在 OneBot V11 的超级用户私聊中提交一次歌曲创作，并用原任务 ID 查询结果。创作会使用所选应用的 Credits。
+
+从作者发行页安装独立插件：
 
 ```sh
-python -m pip install .
+python -m pip install https://github.com/AceDataCloud/NoneBotPluginAceMusicStandalone/releases/download/v0.1.0/nonebot_plugin_ace_music-0.1.0-py3-none-any.whl
 ```
 
 在 NoneBot 项目中启用 OneBot V11 适配器并加载 `nonebot.load_plugin("nonebot_plugin_ace_music")`。在 [Ace 应用](https://platform.acedata.cloud/console/applications?utm_source=nonebot&utm_medium=referral&utm_campaign=evergreen) 中开通 ACE Music，再配置机器人环境：
